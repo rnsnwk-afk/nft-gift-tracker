@@ -1,4 +1,18 @@
-# Telegram NFT Gift Tracker
+<div align="center">
+
+# NFT Gift Tracker
+
+**Трекер новых лотов коллекционных подарков Telegram через MTProto**
+
+![Python](https://img.shields.io/badge/Python%203.11+-3776AB?logo=python&logoColor=white)
+![aiogram 3](https://img.shields.io/badge/aiogram%203-2CA5E0?logo=telegram&logoColor=white)
+![Telethon](https://img.shields.io/badge/Telethon-26A5E4?logo=telegram&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white)
+![License: MIT](https://img.shields.io/badge/license-MIT-green)
+
+</div>
+
+## О проекте
 
 Трекер новых лотов коллекционных подарков Telegram. Получает данные через MTProto и публикует подходящие лоты от имени бота в темах супергруппы.
 
