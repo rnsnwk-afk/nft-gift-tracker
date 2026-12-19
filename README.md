@@ -12,7 +12,13 @@
 
 <p align="center"><strong>Трекер новых лотов коллекционных подарков Telegram через MTProto</strong></p>
 
-<p align="center"><sub>Python · aiogram 3 · Telethon · SQLite · <a href="LICENSE">View and Reference License</a></sub></p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3.11%2B-3776AB?logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/aiogram-3.x-2CA5E0?logo=telegram&logoColor=white" alt="aiogram 3">
+  <img src="https://img.shields.io/badge/Telethon-26A5E4?logo=telegram&logoColor=white" alt="Telethon">
+  <img src="https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white" alt="SQLite">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-view_only-lightgrey" alt="View and Reference License"></a>
+</p>
 
 ## <a><img src="docs/readme/bell.svg" width="35" alt="" align="absmiddle"></a>О проекте
 
