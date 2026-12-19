@@ -1,18 +1,20 @@
-<div align="center">
+<p align="center">
+  <picture>
+    <source media="(max-width: 576px)" srcset="docs/readme/compact.svg">
+    <img src="docs/readme/cover.svg" width="100%" alt="NFT Gift Tracker — Новые лоты подарков">
+  </picture>
+</p>
 
-# NFT Gift Tracker
+<p align="center">
+  <a href="#start"><img src="docs/readme/start-peach.svg" alt="Запуск" width="112"></a> &nbsp;
+  <a href="https://github.com/rnsnwk-afk/nft-gift-tracker/archive/refs/heads/main.zip"><img src="docs/readme/zip.svg" alt="Скачать ZIP" width="147"></a>
+</p>
 
-**Трекер новых лотов коллекционных подарков Telegram через MTProto**
+<p align="center"><strong>Трекер новых лотов коллекционных подарков Telegram через MTProto</strong></p>
 
-![Python](https://img.shields.io/badge/Python%203.11+-3776AB?logo=python&logoColor=white)
-![aiogram 3](https://img.shields.io/badge/aiogram%203-2CA5E0?logo=telegram&logoColor=white)
-![Telethon](https://img.shields.io/badge/Telethon-26A5E4?logo=telegram&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white)
-![License: MIT](https://img.shields.io/badge/license-MIT-green)
+<p align="center"><sub>Python · aiogram 3 · Telethon · SQLite · <a href="LICENSE">View and Reference License</a></sub></p>
 
-</div>
-
-## О проекте
+## <a><img src="docs/readme/bell.svg" width="35" alt="" align="absmiddle"></a>О проекте
 
 Трекер новых лотов коллекционных подарков Telegram. Получает данные через MTProto и публикует подходящие лоты от имени бота в темах супергруппы.
 
@@ -34,7 +36,9 @@
 - Супергруппа с включёнными темами. Добавьте бота администратором с правом управлять темами и отправлять сообщения.
 - Telegram-аккаунт для авторизации MTProto.
 
-## Установка
+<a id="start"></a>
+
+## <a><img src="docs/readme/terminal.svg" width="35" alt="" align="absmiddle"></a>Установка
 
 Склонируйте репозиторий и перейдите в каталог проекта:
 
@@ -127,4 +131,8 @@ cp .env.example .env
 
 ---
 
-<p align="center">Автор: <b>severom</b> · нужен похожий бот? Пишите в Telegram <a href="https://t.me/cunemu"><b>@cunemu</b></a></p>
+<p align="center">
+  <a href="https://t.me/cunemu"><img src="docs/readme/dm-peach.svg" alt="Написать в Telegram" width="222"></a>
+</p>
+
+[Портфолио severom](https://github.com/rnsnwk-afk) · [Лицензия](LICENSE)
